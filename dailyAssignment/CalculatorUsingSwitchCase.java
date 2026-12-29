@@ -1,19 +1,25 @@
 package dailyassignment;
 
+import java.util.Scanner;
+
 public class CalculatorUsingSwitchCase {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		
-		int result = 0;
+		
 		int firstNumber = 20;
+		int secondNumber = 6;
+		int result = 0;
+		
 		System.out.println("Enter  first number :"+firstNumber);
 		
-		int secondNumber = 6;
+		
 		System.out.println("Enter  second number :"+secondNumber);
 		
+		
 		char operator = '%';
-		System.out.println("Enter operator "+operator);
+		System.out.println("Enter operator :"+operator);
 		
 		switch(operator) {
 		case '+' : 
