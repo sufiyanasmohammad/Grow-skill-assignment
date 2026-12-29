@@ -9,7 +9,7 @@ public class Program13_WhileLoopFactorsOf12 {
 		int num = 1;
 		while(num<=factor) {
 			if(factor%num==0)
-				System.out.print(" "+num);
+				System.out.print(num+",");
 				num++;
 		}
 	}

@@ -6,11 +6,15 @@ public class Program12_WhileLoopFactorialOf7 {
 		
 		int num =7;
 		int fact = 1;
-		
-		while(num>0) {
-			fact = fact*num;
-			num--;
+		int count=1;
+		while(count<=num) {
+			fact = fact*count;
+			if(count<num)
+				System.out.print(count+"*");
+			else
+				System.out.print(count);
+			count++;
 		}
-		System.out.println(fact);
+		System.out.println("="+fact);
 	}
 }
